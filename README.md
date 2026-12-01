@@ -1,6 +1,6 @@
 # Azure Bay Resort - Hotel Booking App
 
-A hotel booking app UI built with Flutter and Material 3 for TMA3084 Software Engineering Lab (Lab 6). It covers the UI only: signup, login and booking are not connected to a backend.
+A hotel booking app UI built for TMA3084 Software Engineering Lab (Lab 6). It covers the UI only: signup, login and booking are not connected to a backend.
 
 ## Pages
 
